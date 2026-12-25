@@ -4,9 +4,9 @@
 
 Clique em um quarteirão e veja os painéis daquele departamento.
 
-[![Assistir ao vídeo de demonstração da Vila Tech](imagens/capa-video.png)](https://github.com/jardeljj/vila-tech-powerbi/blob/main/video/vila-tech-demo.mp4)
+![Demonstração animada da Vila Tech no Power BI](video/vila-tech-demo.webp)
 
-*Clique na imagem para assistir à demonstração.*
+[Baixar o vídeo em alta qualidade (MP4)](https://github.com/jardeljj/vila-tech-powerbi/raw/main/video/vila-tech-demo.mp4)
 
 > Projeto de portfólio. A empresa e todos os dados são fictícios.
 
