@@ -4,7 +4,9 @@
 
 Clique em um quarteirão e veja os painéis daquele departamento.
 
-![Vila Tech durante o dia](imagens/01-vila-dia.png)
+[![Assistir ao vídeo de demonstração da Vila Tech](imagens/capa-video.png)](https://github.com/jardeljj/vila-tech-powerbi/blob/main/video/vila-tech-demo.mp4)
+
+*Clique na imagem para assistir à demonstração.*
 
 > Projeto de portfólio. A empresa e todos os dados são fictícios.
 
@@ -23,6 +25,9 @@ Em muitas empresas, os relatórios ficam espalhados em listas e pastas. A Vila T
 - **Alternar** entre dia e noite
 
 ## Telas
+
+### Vila de dia
+![Vila Tech durante o dia](imagens/01-vila-dia.png)
 
 ### Quarteirão selecionado
 ![Quarteirão Financeiro selecionado](imagens/03-quarteirao-financeiro.png)
