@@ -52,4 +52,9 @@ Power BI (visual personalizado) · JavaScript · HTML · CSS 3D · SVG
 
 Este repositório é uma vitrine do projeto, por isso o código não está publicado. Se quiser ver uma demonstração ou conversar sobre como ele foi feito, fale comigo:
 
+- LinkedIn: [jardel-junior](https://www.linkedin.com/in/jardel-junior/)
 - GitHub: [@jardeljj](https://github.com/jardeljj)
+
+## Autor
+
+Projeto idealizado e desenvolvido por **Jardel Junior**.
