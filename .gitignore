@@ -1,0 +1,10 @@
+# Vitrine: codigo e arquivo do Power BI ficam fora do repositorio
+*.pbix
+*.pbit
+*.pbiviz
+*.js
+*.ts
+*.css
+*.html
+node_modules/
+Thumbs.db
